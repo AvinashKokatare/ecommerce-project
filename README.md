@@ -2,7 +2,7 @@
 
 A beginner-friendly, multi-page ecommerce website built with **HTML**, **CSS** and **JavaScript** to practice front-end fundamentals.
 
-🔗 **Live Demo:** https://avinashkokatare.github.io/ecommerce-website/
+🔗 **Live Demo:** https://avinashkokatare.github.io/ecommerce-project/
 
 ## 📄 Pages
 
