@@ -1,0 +1,38 @@
+# ---------- Privacy / secrets (never upload these) ----------
+.env
+.env.*
+*.pem
+*.key
+*.p12
+secrets.*
+credentials.*
+config.local.*
+
+# ---------- OS junk ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# ---------- Editor / IDE settings ----------
+.vscode/
+.idea/
+*.code-workspace
+*.swp
+*~
+
+# ---------- Logs, temp & backup files ----------
+*.log
+*.tmp
+*.bak
+*.orig
+
+# ---------- Dependencies / build output (if you add npm later) ----------
+node_modules/
+dist/
+.cache/
+
+# ---------- Archives (don't commit zips of the project) ----------
+*.zip
+*.rar
+*.7z
